@@ -1,0 +1,21 @@
+{
+  // --- INTEGRACIÓN CLANGD (Intellisense) ---
+  "C_Cpp.intelliSenseEngine": "disabled", // Aseguramos que Microsoft no interfiera
+  "clangd.path": "clangd", // Asume que clangd está en tu PATH
+  "clangd.arguments": [
+    "--compile-commands-dir=build",
+    "--background-index",
+    "--clang-tidy",
+    "--completion-style=detailed",
+    "--header-insertion=iwyu"
+  ],
+
+  // --- INTEGRACIÓN CMAKE TOOLS ---
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.copyCompileCommands": "${workspaceFolder}/compile_commands.json",
+
+  // Opcional: Para que CMake use Ninja si lo tienes, o Make por defecto
+  "cmake.generator": "Unix Makefiles",
+
+  "editor.formatOnSave": true
+}

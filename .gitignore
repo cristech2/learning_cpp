@@ -1,0 +1,17 @@
+# CMake Build
+build/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Binarios y Objetos
+*.exe
+*.out
+*.o
+*.obj
